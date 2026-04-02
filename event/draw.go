@@ -1,6 +1,7 @@
 package event
 
 import (
+	"maps"
 	"sort"
 	"time"
 
@@ -36,17 +37,13 @@ func (e *event) GetData() model.EventData {
 
 func (e *event) GetHitRule() map[string]model.EventRule {
 	temp := make(map[string]model.EventRule, len(e.hitMap))
-	for k, v := range e.hitMap {
-		temp[k] = v
-	}
+	maps.Copy(temp, e.hitMap)
 	return temp
 }
 
 func (e *event) GetMissRule() map[string]model.EventRule {
 	temp := make(map[string]model.EventRule, len(e.missMap))
-	for k, v := range e.missMap {
-		temp[k] = v
-	}
+	maps.Copy(temp, e.missMap)
 	return temp
 }
 
@@ -196,15 +193,15 @@ func (h *hitRecord) add(begin, end int) {
 // 要求 events 是按照时间顺序做过排序的
 func checkDurationLimit(events []*event, rule model.EventRule) *hitRecord {
 	result := newHitRecord()
-	lenght := len(events)
-	if lenght <= rule.GetTimes() {
+	length := len(events)
+	if length <= rule.GetTimes() {
 		return result
 	}
 
 	hit := false
 	begin, end, count := 0, 0, 0
 	var endTime int64
-	for index := lenght - 1; index >= 0; index-- {
+	for index := length - 1; index >= 0; index-- {
 		item := events[index]
 		if !item.hit(rule) {
 			continue

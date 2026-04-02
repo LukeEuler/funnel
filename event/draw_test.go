@@ -90,7 +90,6 @@ func TestDraw(t *testing.T) {
 	}
 
 	drawTest(t, expectList, events)
-
 }
 
 func TestDraw_axx(t *testing.T) {

@@ -3,7 +3,8 @@ package core
 import (
 	"strings"
 
-	"github.com/antlr/antlr4/runtime/Go/antlr"
+	// "github.com/antlr/antlr4/runtime/Go/antlr"
+	"github.com/antlr4-go/antlr/v4"
 	"github.com/pkg/errors"
 
 	"github.com/LukeEuler/funnel/antlr4/parser"

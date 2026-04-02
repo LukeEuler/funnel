@@ -1,71 +1,18 @@
-// Code generated from Match.g4 by ANTLR 4.9.2. DO NOT EDIT.
+// Code generated from Match.g4 by ANTLR 4.13.2. DO NOT EDIT.
 
 package parser
 
 import (
 	"fmt"
+	"github.com/antlr4-go/antlr/v4"
+	"sync"
 	"unicode"
-
-	"github.com/antlr/antlr4/runtime/Go/antlr"
 )
 
 // Suppress unused import error
 var _ = fmt.Printf
+var _ = sync.Once{}
 var _ = unicode.IsLetter
-
-var serializedLexerAtn = []uint16{
-	3, 24715, 42794, 33075, 47597, 16764, 15335, 30598, 22884, 2, 14, 66, 8,
-	1, 4, 2, 9, 2, 4, 3, 9, 3, 4, 4, 9, 4, 4, 5, 9, 5, 4, 6, 9, 6, 4, 7, 9,
-	7, 4, 8, 9, 8, 4, 9, 9, 9, 4, 10, 9, 10, 4, 11, 9, 11, 4, 12, 9, 12, 4,
-	13, 9, 13, 3, 2, 3, 2, 3, 3, 3, 3, 3, 4, 3, 4, 3, 5, 3, 5, 3, 6, 3, 6,
-	3, 7, 3, 7, 3, 8, 3, 8, 3, 9, 3, 9, 3, 10, 3, 10, 3, 11, 6, 11, 47, 10,
-	11, 13, 11, 14, 11, 48, 3, 12, 3, 12, 7, 12, 53, 10, 12, 12, 12, 14, 12,
-	56, 11, 12, 3, 12, 3, 12, 3, 13, 6, 13, 61, 10, 13, 13, 13, 14, 13, 62,
-	3, 13, 3, 13, 3, 54, 2, 14, 3, 3, 5, 4, 7, 5, 9, 6, 11, 7, 13, 8, 15, 9,
-	17, 10, 19, 11, 21, 12, 23, 13, 25, 14, 3, 2, 4, 6, 2, 50, 59, 67, 92,
-	97, 97, 99, 124, 5, 2, 11, 12, 15, 15, 34, 34, 2, 68, 2, 3, 3, 2, 2, 2,
-	2, 5, 3, 2, 2, 2, 2, 7, 3, 2, 2, 2, 2, 9, 3, 2, 2, 2, 2, 11, 3, 2, 2, 2,
-	2, 13, 3, 2, 2, 2, 2, 15, 3, 2, 2, 2, 2, 17, 3, 2, 2, 2, 2, 19, 3, 2, 2,
-	2, 2, 21, 3, 2, 2, 2, 2, 23, 3, 2, 2, 2, 2, 25, 3, 2, 2, 2, 3, 27, 3, 2,
-	2, 2, 5, 29, 3, 2, 2, 2, 7, 31, 3, 2, 2, 2, 9, 33, 3, 2, 2, 2, 11, 35,
-	3, 2, 2, 2, 13, 37, 3, 2, 2, 2, 15, 39, 3, 2, 2, 2, 17, 41, 3, 2, 2, 2,
-	19, 43, 3, 2, 2, 2, 21, 46, 3, 2, 2, 2, 23, 50, 3, 2, 2, 2, 25, 60, 3,
-	2, 2, 2, 27, 28, 7, 42, 2, 2, 28, 4, 3, 2, 2, 2, 29, 30, 7, 43, 2, 2, 30,
-	6, 3, 2, 2, 2, 31, 32, 7, 48, 2, 2, 32, 8, 3, 2, 2, 2, 33, 34, 7, 40, 2,
-	2, 34, 10, 3, 2, 2, 2, 35, 36, 7, 126, 2, 2, 36, 12, 3, 2, 2, 2, 37, 38,
-	7, 35, 2, 2, 38, 14, 3, 2, 2, 2, 39, 40, 7, 45, 2, 2, 40, 16, 3, 2, 2,
-	2, 41, 42, 7, 63, 2, 2, 42, 18, 3, 2, 2, 2, 43, 44, 7, 64, 2, 2, 44, 20,
-	3, 2, 2, 2, 45, 47, 9, 2, 2, 2, 46, 45, 3, 2, 2, 2, 47, 48, 3, 2, 2, 2,
-	48, 46, 3, 2, 2, 2, 48, 49, 3, 2, 2, 2, 49, 22, 3, 2, 2, 2, 50, 54, 7,
-	41, 2, 2, 51, 53, 11, 2, 2, 2, 52, 51, 3, 2, 2, 2, 53, 56, 3, 2, 2, 2,
-	54, 55, 3, 2, 2, 2, 54, 52, 3, 2, 2, 2, 55, 57, 3, 2, 2, 2, 56, 54, 3,
-	2, 2, 2, 57, 58, 7, 41, 2, 2, 58, 24, 3, 2, 2, 2, 59, 61, 9, 3, 2, 2, 60,
-	59, 3, 2, 2, 2, 61, 62, 3, 2, 2, 2, 62, 60, 3, 2, 2, 2, 62, 63, 3, 2, 2,
-	2, 63, 64, 3, 2, 2, 2, 64, 65, 8, 13, 2, 2, 65, 26, 3, 2, 2, 2, 7, 2, 46,
-	48, 54, 62, 3, 8, 2, 2,
-}
-
-var lexerChannelNames = []string{
-	"DEFAULT_TOKEN_CHANNEL", "HIDDEN",
-}
-
-var lexerModeNames = []string{
-	"DEFAULT_MODE",
-}
-
-var lexerLiteralNames = []string{
-	"", "'('", "')'", "'.'", "'&'", "'|'", "'!'", "'+'", "'='", "'>'",
-}
-
-var lexerSymbolicNames = []string{
-	"", "", "", "", "AND", "OR", "NOT", "EXIST", "EQUAL", "CONTAINS", "KI",
-	"VALUE", "WHITESPACE",
-}
-
-var lexerRuleNames = []string{
-	"T__0", "T__1", "T__2", "AND", "OR", "NOT", "EXIST", "EQUAL", "CONTAINS",
-	"KI", "VALUE", "WHITESPACE",
-}
 
 type MatchLexer struct {
 	*antlr.BaseLexer
@@ -74,28 +21,100 @@ type MatchLexer struct {
 	// TODO: EOF string
 }
 
-// NewMatchLexer produces a new lexer instance for the optional input antlr.CharStream.
-//
-// The *MatchLexer instance produced may be reused by calling the SetInputStream method.
-// The initial lexer configuration is expensive to construct, and the object is not thread-safe;
-// however, if used within a Golang sync.Pool, the construction cost amortizes well and the
-// objects can be used in a thread-safe manner.
-func NewMatchLexer(input antlr.CharStream) *MatchLexer {
-	l := new(MatchLexer)
-	lexerDeserializer := antlr.NewATNDeserializer(nil)
-	lexerAtn := lexerDeserializer.DeserializeFromUInt16(serializedLexerAtn)
-	lexerDecisionToDFA := make([]*antlr.DFA, len(lexerAtn.DecisionToState))
-	for index, ds := range lexerAtn.DecisionToState {
-		lexerDecisionToDFA[index] = antlr.NewDFA(ds, index)
-	}
-	l.BaseLexer = antlr.NewBaseLexer(input)
-	l.Interpreter = antlr.NewLexerATNSimulator(l, lexerAtn, lexerDecisionToDFA, antlr.NewPredictionContextCache())
+var MatchLexerLexerStaticData struct {
+	once                   sync.Once
+	serializedATN          []int32
+	ChannelNames           []string
+	ModeNames              []string
+	LiteralNames           []string
+	SymbolicNames          []string
+	RuleNames              []string
+	PredictionContextCache *antlr.PredictionContextCache
+	atn                    *antlr.ATN
+	decisionToDFA          []*antlr.DFA
+}
 
-	l.channelNames = lexerChannelNames
-	l.modeNames = lexerModeNames
-	l.RuleNames = lexerRuleNames
-	l.LiteralNames = lexerLiteralNames
-	l.SymbolicNames = lexerSymbolicNames
+func matchlexerLexerInit() {
+	staticData := &MatchLexerLexerStaticData
+	staticData.ChannelNames = []string{
+		"DEFAULT_TOKEN_CHANNEL", "HIDDEN",
+	}
+	staticData.ModeNames = []string{
+		"DEFAULT_MODE",
+	}
+	staticData.LiteralNames = []string{
+		"", "'('", "')'", "'.'", "'&'", "'|'", "'!'", "'+'", "'='", "'>'",
+	}
+	staticData.SymbolicNames = []string{
+		"", "", "", "", "AND", "OR", "NOT", "EXIST", "EQUAL", "CONTAINS", "KI",
+		"VALUE", "WHITESPACE",
+	}
+	staticData.RuleNames = []string{
+		"T__0", "T__1", "T__2", "AND", "OR", "NOT", "EXIST", "EQUAL", "CONTAINS",
+		"KI", "VALUE", "WHITESPACE",
+	}
+	staticData.PredictionContextCache = antlr.NewPredictionContextCache()
+	staticData.serializedATN = []int32{
+		4, 0, 12, 64, 6, -1, 2, 0, 7, 0, 2, 1, 7, 1, 2, 2, 7, 2, 2, 3, 7, 3, 2,
+		4, 7, 4, 2, 5, 7, 5, 2, 6, 7, 6, 2, 7, 7, 7, 2, 8, 7, 8, 2, 9, 7, 9, 2,
+		10, 7, 10, 2, 11, 7, 11, 1, 0, 1, 0, 1, 1, 1, 1, 1, 2, 1, 2, 1, 3, 1, 3,
+		1, 4, 1, 4, 1, 5, 1, 5, 1, 6, 1, 6, 1, 7, 1, 7, 1, 8, 1, 8, 1, 9, 4, 9,
+		45, 8, 9, 11, 9, 12, 9, 46, 1, 10, 1, 10, 5, 10, 51, 8, 10, 10, 10, 12,
+		10, 54, 9, 10, 1, 10, 1, 10, 1, 11, 4, 11, 59, 8, 11, 11, 11, 12, 11, 60,
+		1, 11, 1, 11, 1, 52, 0, 12, 1, 1, 3, 2, 5, 3, 7, 4, 9, 5, 11, 6, 13, 7,
+		15, 8, 17, 9, 19, 10, 21, 11, 23, 12, 1, 0, 2, 4, 0, 48, 57, 65, 90, 95,
+		95, 97, 122, 3, 0, 9, 10, 13, 13, 32, 32, 66, 0, 1, 1, 0, 0, 0, 0, 3, 1,
+		0, 0, 0, 0, 5, 1, 0, 0, 0, 0, 7, 1, 0, 0, 0, 0, 9, 1, 0, 0, 0, 0, 11, 1,
+		0, 0, 0, 0, 13, 1, 0, 0, 0, 0, 15, 1, 0, 0, 0, 0, 17, 1, 0, 0, 0, 0, 19,
+		1, 0, 0, 0, 0, 21, 1, 0, 0, 0, 0, 23, 1, 0, 0, 0, 1, 25, 1, 0, 0, 0, 3,
+		27, 1, 0, 0, 0, 5, 29, 1, 0, 0, 0, 7, 31, 1, 0, 0, 0, 9, 33, 1, 0, 0, 0,
+		11, 35, 1, 0, 0, 0, 13, 37, 1, 0, 0, 0, 15, 39, 1, 0, 0, 0, 17, 41, 1,
+		0, 0, 0, 19, 44, 1, 0, 0, 0, 21, 48, 1, 0, 0, 0, 23, 58, 1, 0, 0, 0, 25,
+		26, 5, 40, 0, 0, 26, 2, 1, 0, 0, 0, 27, 28, 5, 41, 0, 0, 28, 4, 1, 0, 0,
+		0, 29, 30, 5, 46, 0, 0, 30, 6, 1, 0, 0, 0, 31, 32, 5, 38, 0, 0, 32, 8,
+		1, 0, 0, 0, 33, 34, 5, 124, 0, 0, 34, 10, 1, 0, 0, 0, 35, 36, 5, 33, 0,
+		0, 36, 12, 1, 0, 0, 0, 37, 38, 5, 43, 0, 0, 38, 14, 1, 0, 0, 0, 39, 40,
+		5, 61, 0, 0, 40, 16, 1, 0, 0, 0, 41, 42, 5, 62, 0, 0, 42, 18, 1, 0, 0,
+		0, 43, 45, 7, 0, 0, 0, 44, 43, 1, 0, 0, 0, 45, 46, 1, 0, 0, 0, 46, 44,
+		1, 0, 0, 0, 46, 47, 1, 0, 0, 0, 47, 20, 1, 0, 0, 0, 48, 52, 5, 39, 0, 0,
+		49, 51, 9, 0, 0, 0, 50, 49, 1, 0, 0, 0, 51, 54, 1, 0, 0, 0, 52, 53, 1,
+		0, 0, 0, 52, 50, 1, 0, 0, 0, 53, 55, 1, 0, 0, 0, 54, 52, 1, 0, 0, 0, 55,
+		56, 5, 39, 0, 0, 56, 22, 1, 0, 0, 0, 57, 59, 7, 1, 0, 0, 58, 57, 1, 0,
+		0, 0, 59, 60, 1, 0, 0, 0, 60, 58, 1, 0, 0, 0, 60, 61, 1, 0, 0, 0, 61, 62,
+		1, 0, 0, 0, 62, 63, 6, 11, 0, 0, 63, 24, 1, 0, 0, 0, 5, 0, 44, 46, 52,
+		60, 1, 6, 0, 0,
+	}
+	deserializer := antlr.NewATNDeserializer(nil)
+	staticData.atn = deserializer.Deserialize(staticData.serializedATN)
+	atn := staticData.atn
+	staticData.decisionToDFA = make([]*antlr.DFA, len(atn.DecisionToState))
+	decisionToDFA := staticData.decisionToDFA
+	for index, state := range atn.DecisionToState {
+		decisionToDFA[index] = antlr.NewDFA(state, index)
+	}
+}
+
+// MatchLexerInit initializes any static state used to implement MatchLexer. By default the
+// static state used to implement the lexer is lazily initialized during the first call to
+// NewMatchLexer(). You can call this function if you wish to initialize the static state ahead
+// of time.
+func MatchLexerInit() {
+	staticData := &MatchLexerLexerStaticData
+	staticData.once.Do(matchlexerLexerInit)
+}
+
+// NewMatchLexer produces a new lexer instance for the optional input antlr.CharStream.
+func NewMatchLexer(input antlr.CharStream) *MatchLexer {
+	MatchLexerInit()
+	l := new(MatchLexer)
+	l.BaseLexer = antlr.NewBaseLexer(input)
+	staticData := &MatchLexerLexerStaticData
+	l.Interpreter = antlr.NewLexerATNSimulator(l, staticData.atn, staticData.decisionToDFA, staticData.PredictionContextCache)
+	l.channelNames = staticData.ChannelNames
+	l.modeNames = staticData.ModeNames
+	l.RuleNames = staticData.RuleNames
+	l.LiteralNames = staticData.LiteralNames
+	l.SymbolicNames = staticData.SymbolicNames
 	l.GrammarFileName = "Match.g4"
 	// TODO: l.EOF = antlr.TokenEOF
 
